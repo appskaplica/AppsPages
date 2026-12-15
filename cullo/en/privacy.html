@@ -27,25 +27,37 @@
 <body>
 
 <h1>Cullo Privacy Policy</h1>
-<p>Last updated: November 8, 2026</p>
+<p>Last updated: December 15, 2026</p>
 
-<p>Cullo is an iOS app that finds duplicate and similar photos, bursts, screenshots and large videos on your iPhone and helps you free up space. This page explains what data the app uses, where it is stored and how.</p>
+<p>Cullo is an iOS app that helps you free up space on your iPhone: it finds duplicate and similar photos and videos, bursts, screenshots and large videos, cleans up duplicate contacts and can keep private photos in a hidden album. This page explains what data the app uses, where it is stored and how.</p>
 
 <h2>Data we collect</h2>
-<p>None. Cullo has no servers, accounts, analytics or advertising tools, and we never track you. Your photos, videos and analysis results never leave your device — we cannot see them. The only exception is when you choose to email us yourself (see below).</p>
+<p>Cullo has no servers, accounts or advertising, and we never track you. Your photos, videos, contacts and analysis results never leave your device — we cannot see them.</p>
+<p><strong>Anonymous usage statistics:</strong> Cullo may send anonymous usage counts through TelemetryDeck, a privacy-focused analytics service, for example “a scan finished”, “the paywall was shown” or “a purchase was completed”. Numbers are sent only in coarse ranges (such as “1–5 GB”). These signals never contain photos, videos, contacts, file names, names or anything that identifies you; TelemetryDeck hashes its random app identifier on the device, and the data is not linked to you or used for tracking. You can turn this off at any time in the Premium tab with “Share anonymous usage data”.</p>
+<p>The only other exception is when you choose to email us yourself (see below).</p>
 
 <h2>Your photo library</h2>
 <ul>
-  <li><strong>Analysis:</strong> When you grant access, Cullo analyzes your photos and videos only on your iPhone: it finds exact duplicates with a file hash (SHA-256), and similar shots, sharpness, open eyes and face quality with Apple's Vision framework. Only files stored on the device are read for analysis; originals kept only in iCloud are not downloaded for it.</li>
+  <li><strong>Analysis:</strong> When you grant access, Cullo analyzes your photos and videos only on your iPhone: it finds exact duplicates with a file hash (SHA-256), and similar shots, similar videos, sharpness, open eyes and face quality with Apple's Vision framework. Only files stored on the device are read for analysis; originals kept only in iCloud are not downloaded for it.</li>
   <li><strong>Viewing:</strong> When you open a photo full screen or play a video whose original is only in iCloud, iOS fetches it from Apple's servers. This is done by Apple, just as in the Photos app — never through our servers.</li>
-  <li><strong>Deleting:</strong> Cullo never deletes anything on its own. Items you select are moved to “Recently Deleted” only after you confirm and iOS asks once more, and they stay there for 30 days. If iCloud Photos is on, the deletion applies to all your devices signed in to the same Apple Account.</li>
-  <li><strong>Shrinking videos:</strong> Shrinking happens on your device. The new version is first prepared as a temporary file; if you accept it, it is saved to your library and the original is moved to “Recently Deleted”. Temporary files you don't accept are deleted.</li>
+  <li><strong>Deleting:</strong> Cullo never deletes anything on its own. Items you select (including photos you swipe left in “Swipe to Clean”) are moved to “Recently Deleted” only after you confirm and iOS asks once more, and they stay there for 30 days. If iCloud Photos is on, the deletion applies to all your devices signed in to the same Apple Account.</li>
+  <li><strong>Shrinking videos and converting Live Photos:</strong> This happens on your device. The new version is first prepared as a temporary file; if you accept it, it is saved to your library and the original is moved to “Recently Deleted”. Temporary files you don't accept are deleted.</li>
+</ul>
+
+<h2>Your contacts</h2>
+<p>Cullo reads your contacts only if you open the Contacts cleaner and allow access. It compares names, phone numbers and e-mail addresses on your device to find duplicates and contacts without a name or number; nothing is uploaded. Contacts are merged or deleted only when you confirm, using Apple's Contacts framework, so the change applies wherever your contacts sync (for example iCloud). Before a contact is removed, Cullo keeps a copy of its details in the app's own storage under “Removed”, so you can restore it or export it as a vCard file. You can delete these copies in the app at any time. You can turn off Cullo's access in Settings › Privacy & Security › Contacts.</p>
+
+<h2>Hidden Album, PIN and Face ID</h2>
+<ul>
+  <li><strong>Hidden photos:</strong> Photos and videos you move to the Hidden Album are copied into the app's own protected storage on your iPhone (with their date, location and favorite status) and then, after iOS's confirmation, removed from your library. They are never uploaded. Like other app data, they are included in your iPhone backup if you use iCloud Backup or back up to a computer. Deleting the app deletes them, so restore them to your library first.</li>
+  <li><strong>PIN:</strong> Your PIN is stored only as a salted hash in your device's Keychain, never in plain text, and never leaves the device.</li>
+  <li><strong>Face ID / Touch ID:</strong> If you turn it on, iOS checks your face or fingerprint and only tells Cullo whether it matched. Cullo never receives or stores biometric data. “Forgot PIN” uses your iPhone's own passcode in the same way.</li>
 </ul>
 
 <h2>Data stored on your device</h2>
 <ul>
   <li><strong>Scan results:</strong> The groups from your last scan are stored in the app's own storage as photo identifiers only (no image content), so results appear without rescanning each time. File sizes and quality scores are also cached to speed things up.</li>
-  <li><strong>Preferences:</strong> Groups you hide with “Not similar” and the list of videos that couldn't be shrunk are stored on your device.</li>
+  <li><strong>Preferences:</strong> Groups you hide with “Not similar”, your “Swipe to Clean” progress (photo identifiers and your choices), the list of videos that couldn't be shrunk, your appearance and language choices and whether a special offer was shown are stored on your device.</li>
   <li><strong>Widget and statistics:</strong> A storage summary, the space you can clean and your cleaning statistics (numbers of items deleted and space recovered) are kept in the app's shared container so the widget can show them. These are numbers only — no photos or identifiers.</li>
   <li><strong>Free quota:</strong> How much you have deleted on the free plan (a single number) is stored in your device's Keychain, so reinstalling the app does not reset the quota. It contains no personal data and never leaves your device.</li>
   <li><strong>Reminder:</strong> If you turn on the weekly clean-up reminder, the notification is scheduled locally on your device. The numbers in it (new items and the space you can free) are calculated on the device; no push service is used.</li>
@@ -58,7 +70,7 @@
 <p>Pro subscriptions are processed by Apple through the App Store. We have no access to your payment information. You can manage or cancel your subscription in Settings › [your name] › Subscriptions.</p>
 
 <h2>Deleting your data</h2>
-<p>Deleting the app removes the scan results, cache, preferences and statistics from your device. The number that records your used free quota stays in the Keychain so the quota isn't reset by reinstalling. You can turn off Cullo's access to your photo library at any time in Settings › Privacy & Security › Photos.</p>
+<p>Deleting the app removes the scan results, cache, preferences, statistics, the Hidden Album and the copies of removed contacts from your device. The PIN hash and the number that records your used free quota stay in the Keychain. You can turn off Cullo's access to your photos and contacts at any time in Settings › Privacy & Security.</p>
 
 <h2>Children</h2>
 <p>The app does not knowingly collect data from children — it does not collect personal data from anyone.</p>

@@ -27,28 +27,40 @@
 <body>
 
 <h1>Politique de confidentialité de Cullo</h1>
-<p>Dernière mise à jour : 8 novembre 2026</p>
+<p>Dernière mise à jour : 15 décembre 2026</p>
 
-<p>Cullo est une app iOS qui trouve sur votre iPhone les photos en double et similaires, les rafales, les captures d’écran et les grandes vidéos, et vous aide à libérer de l’espace. Cette page explique quelles données l’app utilise, où elles sont stockées et comment.</p>
+<p>Cullo est une app iOS qui vous aide à libérer de l’espace sur votre iPhone : elle trouve les photos et vidéos en double et similaires, les rafales, les captures d’écran et les grandes vidéos, nettoie les contacts en double et peut conserver des photos privées dans un album masqué. Cette page explique quelles données l’app utilise, où elles sont stockées et comment.</p>
 
 <h2>Données que nous collectons</h2>
-<p>Aucune. Cullo n’a ni serveurs, ni comptes, ni outils d’analyse ou de publicité, et nous ne vous suivons jamais. Vos photos, vidéos et résultats d’analyse ne quittent jamais votre appareil — nous ne pouvons pas les voir. Seule exception : si vous choisissez de nous écrire par e-mail (voir plus bas).</p>
+<p>Cullo n’a ni serveurs, ni comptes, ni publicité, et nous ne vous suivons jamais. Vos photos, vidéos, contacts et résultats d’analyse ne quittent jamais votre appareil — nous ne pouvons pas les voir.</p>
+<p><strong>Statistiques d’utilisation anonymes :</strong> Cullo peut envoyer des statistiques d’utilisation anonymes via TelemetryDeck, un service d’analyse respectueux de la vie privée, par exemple « une analyse est terminée », « l’écran d’abonnement a été affiché » ou « un achat a été effectué ». Les nombres ne sont envoyés que sous forme de tranches larges (par exemple « 1–5 Go »). Ces signaux ne contiennent jamais de photos, de vidéos, de contacts, de noms de fichiers, de noms ni rien qui vous identifie ; TelemetryDeck hache son identifiant d’app aléatoire sur l’appareil, et les données ne sont ni liées à vous ni utilisées pour vous suivre. Vous pouvez désactiver cela à tout moment dans l’onglet Premium avec « Partager des données d’utilisation anonymes ».</p>
+<p>La seule autre exception : si vous choisissez de nous écrire par e-mail (voir ci-dessous).</p>
 
 <h2>Votre photothèque</h2>
 <ul>
-  <li><strong>Analyse :</strong> si vous l’autorisez, Cullo analyse vos photos et vidéos uniquement sur votre iPhone : il trouve les doublons exacts par empreinte de fichier (SHA-256), et les photos similaires, la netteté, les yeux ouverts et la qualité du visage avec le framework Vision d’Apple. Seuls les fichiers présents sur l’appareil sont lus ; les originaux stockés uniquement dans iCloud ne sont pas téléchargés pour l’analyse.</li>
-  <li><strong>Affichage :</strong> quand vous ouvrez une photo en plein écran ou lisez une vidéo dont l’original n’est que dans iCloud, iOS la récupère sur les serveurs d’Apple. C’est Apple qui s’en charge, comme dans l’app Photos — jamais via nos serveurs.</li>
-  <li><strong>Suppression :</strong> Cullo ne supprime jamais rien de lui-même. Les éléments choisis ne passent dans « Supprimés récemment » qu’après votre confirmation et une nouvelle demande d’iOS, et y restent 30 jours. Si Photos iCloud est activé, la suppression s’applique à tous vos appareils connectés au même compte Apple.</li>
-  <li><strong>Réduction des vidéos :</strong> elle se fait sur votre appareil. La nouvelle version est d’abord préparée dans un fichier temporaire ; si vous l’acceptez, elle est enregistrée dans votre photothèque et l’original passe dans « Supprimés récemment ». Les fichiers temporaires refusés sont supprimés.</li>
+  <li><strong>Analyse :</strong> Lorsque vous autorisez l’accès, Cullo analyse vos photos et vidéos uniquement sur votre iPhone : il trouve les doublons exacts grâce à une empreinte de fichier (SHA-256), et les photos similaires, les vidéos similaires, la netteté, les yeux ouverts et la qualité du visage grâce au framework Vision d’Apple. Seuls les fichiers stockés sur l’appareil sont lus pour l’analyse ; les originaux conservés uniquement dans iCloud ne sont pas téléchargés pour cela.</li>
+  <li><strong>Affichage :</strong> Lorsque vous ouvrez une photo en plein écran ou lisez une vidéo dont l’original n’est que dans iCloud, iOS la récupère sur les serveurs d’Apple. C’est Apple qui s’en charge, comme dans l’app Photos — jamais via nos serveurs.</li>
+  <li><strong>Suppression :</strong> Cullo ne supprime jamais rien de lui-même. Les éléments que vous sélectionnez (y compris les photos que vous glissez à gauche dans « Glisser pour trier ») ne sont placés dans « Suppressions récentes » qu’après votre confirmation et une nouvelle demande d’iOS, et y restent 30 jours. Si Photos iCloud est activé, la suppression s’applique à tous vos appareils connectés au même compte Apple.</li>
+  <li><strong>Réduction des vidéos et conversion des Live Photos :</strong> Cela se fait sur votre appareil. La nouvelle version est d’abord préparée dans un fichier temporaire ; si vous l’acceptez, elle est enregistrée dans votre photothèque et l’original est placé dans « Suppressions récentes ». Les fichiers temporaires que vous refusez sont supprimés.</li>
+</ul>
+
+<h2>Vos contacts</h2>
+<p>Cullo ne lit vos contacts que si vous ouvrez le nettoyage des contacts et autorisez l’accès. Il compare les noms, numéros de téléphone et adresses e-mail sur votre appareil pour trouver les doublons et les contacts sans nom ni numéro ; rien n’est envoyé. Les contacts ne sont fusionnés ou supprimés qu’après votre confirmation, avec le framework Contacts d’Apple : la modification s’applique donc partout où vos contacts sont synchronisés (par exemple iCloud). Avant de retirer un contact, Cullo conserve une copie de ses informations dans le stockage propre de l’app, sous « Retirés », pour que vous puissiez le restaurer ou l’exporter en fichier vCard. Vous pouvez supprimer ces copies dans l’app à tout moment. Vous pouvez désactiver l’accès de Cullo dans Réglages › Confidentialité et sécurité › Contacts.</p>
+
+<h2>Album masqué, code PIN et Face ID</h2>
+<ul>
+  <li><strong>Photos masquées :</strong> Les photos et vidéos que vous placez dans l’album masqué sont copiées dans le stockage protégé de l’app sur votre iPhone (avec leur date, leur lieu et leur statut de favori), puis, après confirmation d’iOS, retirées de votre photothèque. Elles ne sont jamais envoyées en ligne. Comme les autres données d’apps, elles sont incluses dans la sauvegarde de votre iPhone si vous utilisez la sauvegarde iCloud ou sauvegardez sur un ordinateur. Supprimer l’app les supprime : restaurez-les d’abord dans votre photothèque.</li>
+  <li><strong>Code PIN :</strong> Votre code est stocké uniquement sous forme d’empreinte salée dans le trousseau de votre appareil, jamais en clair, et ne quitte jamais l’appareil.</li>
+  <li><strong>Face ID / Touch ID :</strong> Si vous l’activez, iOS vérifie votre visage ou votre empreinte et indique seulement à Cullo si la vérification a réussi. Cullo ne reçoit ni ne stocke jamais de données biométriques. « Code oublié ? » utilise le code de votre iPhone de la même manière.</li>
 </ul>
 
 <h2>Données stockées sur votre appareil</h2>
 <ul>
-  <li><strong>Résultats d’analyse :</strong> les groupes de votre dernière analyse sont stockés dans l’espace de l’app sous forme d’identifiants de photos uniquement (sans contenu d’image), pour s’afficher sans tout réanalyser. Les tailles de fichiers et les scores de qualité sont aussi mis en cache.</li>
-  <li><strong>Préférences :</strong> les groupes masqués avec « Pas similaires » et la liste des vidéos impossibles à réduire sont stockés sur votre appareil.</li>
-  <li><strong>Widget et statistiques :</strong> un résumé du stockage, l’espace à nettoyer et vos statistiques (nombre d’éléments supprimés et espace récupéré) sont gardés dans le conteneur partagé de l’app pour que le widget les affiche. Ce ne sont que des nombres — ni photos ni identifiants.</li>
-  <li><strong>Quota gratuit :</strong> ce que vous avez supprimé avec l’offre gratuite (un seul nombre) est stocké dans le trousseau de votre appareil, pour qu’une réinstallation ne remette pas le quota à zéro. Il ne contient aucune donnée personnelle et ne quitte jamais votre appareil.</li>
-  <li><strong>Rappel :</strong> si vous activez le rappel de ménage hebdomadaire, la notification est programmée localement sur votre appareil. Les chiffres qu’elle contient (nouveaux éléments et espace à libérer) sont calculés sur l’appareil ; aucun service push n’est utilisé.</li>
+  <li><strong>Résultats d’analyse :</strong> Les groupes de votre dernière analyse sont enregistrés dans le stockage propre de l’app, uniquement sous forme d’identifiants de photos (sans contenu d’image), pour que les résultats s’affichent sans nouvelle analyse. Les tailles de fichiers et les scores de qualité sont aussi mis en cache pour aller plus vite.</li>
+  <li><strong>Préférences :</strong> Les groupes que vous masquez avec « Pas similaires », votre progression dans « Glisser pour trier » (identifiants de photos et vos choix), la liste des vidéos qui n’ont pas pu être réduites, vos choix d’apparence et de langue et le fait qu’une offre spéciale a été affichée sont stockés sur votre appareil.</li>
+  <li><strong>Widget et statistiques :</strong> Un résumé du stockage, l’espace que vous pouvez libérer et vos statistiques de nettoyage (nombre d’éléments supprimés et espace récupéré) sont conservés dans le conteneur partagé de l’app pour que le widget puisse les afficher. Ce ne sont que des nombres — aucune photo ni aucun identifiant.</li>
+  <li><strong>Quota gratuit :</strong> Ce que vous avez supprimé avec l’offre gratuite (un seul nombre) est stocké dans le trousseau de votre appareil, pour qu’une réinstallation ne réinitialise pas le quota. Il ne contient aucune donnée personnelle et ne quitte jamais votre appareil.</li>
+  <li><strong>Rappel :</strong> Si vous activez le rappel de nettoyage hebdomadaire, la notification est programmée localement sur votre appareil. Les nombres qu’elle contient (nouveaux éléments et espace libérable) sont calculés sur l’appareil ; aucun service push n’est utilisé.</li>
 </ul>
 
 <h2>Nous contacter par e-mail</h2>
@@ -58,10 +70,10 @@
 <p>Les abonnements Pro sont traités par Apple via l’App Store. Nous n’avons pas accès à vos informations de paiement. Vous pouvez gérer ou résilier votre abonnement dans Réglages › [votre nom] › Abonnements.</p>
 
 <h2>Supprimer vos données</h2>
-<p>Supprimer l’app efface de votre appareil les résultats d’analyse, le cache, les préférences et les statistiques. Le nombre qui enregistre votre quota gratuit utilisé reste dans le trousseau pour qu’une réinstallation ne le remette pas à zéro. Vous pouvez retirer à Cullo l’accès à votre photothèque à tout moment dans Réglages › Confidentialité et sécurité › Photos.</p>
+<p>Supprimer l’app efface de votre appareil les résultats d’analyse, le cache, les préférences, les statistiques, l’album masqué et les copies des contacts retirés. L’empreinte du code PIN et le nombre qui enregistre votre quota gratuit utilisé restent dans le trousseau. Vous pouvez désactiver l’accès de Cullo à vos photos et contacts à tout moment dans Réglages › Confidentialité et sécurité.</p>
 
 <h2>Enfants</h2>
-<p>L’app ne collecte pas sciemment de données sur les enfants — elle ne collecte de données personnelles sur personne.</p>
+<p>L’app ne collecte pas sciemment de données auprès d’enfants — elle ne collecte de données personnelles auprès de personne.</p>
 
 <h2>Modifications</h2>
 <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date.</p>

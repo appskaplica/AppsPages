@@ -27,41 +27,53 @@
 <body>
 
 <h1>Política de Privacidade do Cullo</h1>
-<p>Última atualização: 8 de novembro de 2026</p>
+<p>Última atualização: 15 de dezembro de 2026</p>
 
-<p>O Cullo é um app para iOS que encontra no seu iPhone fotos duplicadas e semelhantes, intermitências, capturas de tela e vídeos grandes, e ajuda você a liberar espaço. Esta página explica quais dados o app usa, onde ficam e como.</p>
+<p>O Cullo é um app para iOS que ajuda você a liberar espaço no iPhone: encontra fotos e vídeos duplicados e semelhantes, intermitências, capturas de tela e vídeos grandes, limpa contatos duplicados e pode guardar fotos privadas em um álbum oculto. Esta página explica quais dados o app usa, onde ficam e como.</p>
 
 <h2>Dados que coletamos</h2>
-<p>Nenhum. O Cullo não tem servidores, contas, ferramentas de análise nem de publicidade, e nunca rastreamos você. Suas fotos, vídeos e resultados de análise nunca saem do dispositivo — não conseguimos vê-los. A única exceção é se você decidir nos escrever por e-mail (veja abaixo).</p>
+<p>O Cullo não tem servidores, contas nem anúncios, e nunca rastreamos você. Suas fotos, vídeos, contatos e resultados de análise nunca saem do dispositivo — não conseguimos vê-los.</p>
+<p><strong>Estatísticas de uso anônimas:</strong> O Cullo pode enviar contagens de uso anônimas pelo TelemetryDeck, um serviço de análise focado em privacidade, por exemplo “uma varredura terminou”, “a tela de assinatura foi exibida” ou “uma compra foi concluída”. Os números são enviados apenas em faixas amplas (como “1–5 GB”). Esses sinais nunca contêm fotos, vídeos, contatos, nomes de arquivo, nomes nem nada que identifique você; o TelemetryDeck aplica hash ao seu identificador aleatório do app no dispositivo, e os dados não são vinculados a você nem usados para rastreamento. Você pode desativar isso a qualquer momento na aba Premium, em “Compartilhar dados de uso anônimos”.</p>
+<p>A única outra exceção é se você decidir nos enviar um e-mail (veja abaixo).</p>
 
 <h2>Sua fototeca</h2>
 <ul>
-  <li><strong>Análise:</strong> com sua permissão, o Cullo analisa fotos e vídeos só no seu iPhone: encontra duplicadas exatas por hash do arquivo (SHA-256), e fotos semelhantes, nitidez, olhos abertos e qualidade do rosto com o framework Vision da Apple. Só são lidos arquivos que estão no dispositivo; originais que estão apenas no iCloud não são baixados para a análise.</li>
-  <li><strong>Visualização:</strong> ao abrir uma foto em tela cheia ou reproduzir um vídeo cujo original está só no iCloud, o iOS o busca nos servidores da Apple. Isso é feito pela Apple, como no app Fotos — nunca pelos nossos servidores.</li>
-  <li><strong>Exclusão:</strong> o Cullo nunca apaga nada sozinho. Os itens escolhidos só vão para “Apagados” depois da sua confirmação e de uma nova pergunta do iOS, e ficam lá por 30 dias. Se Fotos do iCloud estiver ativado, a exclusão vale para todos os dispositivos conectados à mesma Conta Apple.</li>
-  <li><strong>Redução de vídeos:</strong> acontece no seu dispositivo. A nova versão é preparada primeiro como arquivo temporário; se você aceitar, ela é salva na fototeca e o original vai para “Apagados”. Arquivos temporários não aceitos são apagados.</li>
+  <li><strong>Análise:</strong> Quando você permite o acesso, o Cullo analisa suas fotos e vídeos apenas no iPhone: encontra duplicadas exatas com um hash do arquivo (SHA-256), e fotos semelhantes, vídeos semelhantes, nitidez, olhos abertos e qualidade do rosto com o framework Vision da Apple. Para a análise, só são lidos os arquivos guardados no dispositivo; originais que estão apenas no iCloud não são baixados para isso.</li>
+  <li><strong>Visualização:</strong> Quando você abre uma foto em tela cheia ou reproduz um vídeo cujo original está apenas no iCloud, o iOS o busca nos servidores da Apple. Quem faz isso é a Apple, como no app Fotos — nunca nossos servidores.</li>
+  <li><strong>Exclusão:</strong> O Cullo nunca apaga nada sozinho. Os itens que você seleciona (inclusive as fotos que você desliza para a esquerda em “Deslize para limpar”) vão para “Apagados” somente depois que você confirma e o iOS pergunta mais uma vez, e ficam lá por 30 dias. Se as Fotos do iCloud estiverem ativadas, a exclusão vale para todos os dispositivos com a mesma Conta Apple.</li>
+  <li><strong>Reduzir vídeos e converter Live Photos:</strong> Isso acontece no dispositivo. A nova versão é preparada primeiro como arquivo temporário; se você aceitar, ela é salva na fototeca e o original vai para “Apagados”. Arquivos temporários que você não aceita são apagados.</li>
+</ul>
+
+<h2>Seus contatos</h2>
+<p>O Cullo só lê seus contatos se você abrir a limpeza de contatos e permitir o acesso. Ele compara nomes, números de telefone e e-mails no dispositivo para encontrar duplicados e contatos sem nome ou número; nada é enviado. Os contatos só são combinados ou apagados quando você confirma, usando o framework Contacts da Apple, então a mudança vale onde quer que seus contatos sejam sincronizados (por exemplo, o iCloud). Antes de remover um contato, o Cullo guarda uma cópia dos dados no armazenamento do próprio app, em “Removidos”, para você poder restaurá-lo ou exportá-lo como arquivo vCard. Você pode apagar essas cópias no app quando quiser. Você pode desativar o acesso do Cullo em Ajustes › Privacidade e Segurança › Contatos.</p>
+
+<h2>Álbum oculto, PIN e Face ID</h2>
+<ul>
+  <li><strong>Fotos ocultas:</strong> As fotos e vídeos que você move para o álbum oculto são copiados para o armazenamento protegido do app no iPhone (com data, localização e status de favorito) e depois, com a confirmação do iOS, removidos da fototeca. Eles nunca são enviados. Como outros dados de apps, entram no backup do iPhone se você usa o Backup do iCloud ou faz backup em um computador. Apagar o app apaga esses itens, então restaure-os na fototeca antes.</li>
+  <li><strong>PIN:</strong> Seu PIN é guardado apenas como hash com salt nas Chaves do dispositivo, nunca em texto simples, e nunca sai do dispositivo.</li>
+  <li><strong>Face ID / Touch ID:</strong> Se você ativar, o iOS verifica seu rosto ou digital e informa ao Cullo apenas se houve correspondência. O Cullo nunca recebe nem guarda dados biométricos. “Esqueceu o PIN?” usa o código do iPhone da mesma forma.</li>
 </ul>
 
 <h2>Dados guardados no seu dispositivo</h2>
 <ul>
-  <li><strong>Resultados da análise:</strong> os grupos da última análise ficam no armazenamento do app só como identificadores das fotos (sem conteúdo de imagem), para aparecerem sem analisar tudo de novo. Tamanhos de arquivo e notas de qualidade também ficam em cache.</li>
-  <li><strong>Preferências:</strong> os grupos ocultos com “Não são semelhantes” e a lista de vídeos que não puderam ser reduzidos ficam no seu dispositivo.</li>
-  <li><strong>Widget e estatísticas:</strong> um resumo do armazenamento, o espaço que dá para limpar e suas estatísticas de limpeza (itens apagados e espaço recuperado) ficam no contêiner compartilhado do app para o widget mostrar. São apenas números — sem fotos nem identificadores.</li>
-  <li><strong>Cota grátis:</strong> quanto você apagou no plano grátis (um único número) fica nas Chaves do dispositivo, para que reinstalar o app não zere a cota. Não contém dados pessoais e nunca sai do dispositivo.</li>
-  <li><strong>Lembrete:</strong> se você ativar o lembrete semanal de limpeza, a notificação é agendada localmente no dispositivo. Os números nela (itens novos e espaço que dá para liberar) são calculados no dispositivo; nenhum serviço de push é usado.</li>
+  <li><strong>Resultados da varredura:</strong> Os grupos da última varredura ficam no armazenamento do próprio app apenas como identificadores de fotos (sem conteúdo de imagem), para que os resultados apareçam sem nova varredura. Tamanhos de arquivo e notas de qualidade também ficam em cache para agilizar.</li>
+  <li><strong>Preferências:</strong> Os grupos que você oculta com “Não são semelhantes”, seu progresso em “Deslize para limpar” (identificadores de fotos e suas escolhas), a lista de vídeos que não puderam ser reduzidos, suas escolhas de aparência e idioma e se uma oferta especial foi exibida ficam no seu dispositivo.</li>
+  <li><strong>Widget e estatísticas:</strong> Um resumo do armazenamento, o espaço que você pode limpar e suas estatísticas de limpeza (quantidade de itens apagados e espaço recuperado) ficam no contêiner compartilhado do app para o widget poder exibi-los. São apenas números — sem fotos nem identificadores.</li>
+  <li><strong>Cota gratuita:</strong> Quanto você já apagou no plano gratuito (um único número) fica nas Chaves do dispositivo, para que reinstalar o app não zere a cota. Não contém dados pessoais e nunca sai do dispositivo.</li>
+  <li><strong>Lembrete:</strong> Se você ativar o lembrete semanal de limpeza, a notificação é agendada localmente no dispositivo. Os números nela (novos itens e espaço que pode ser liberado) são calculados no dispositivo; nenhum serviço push é usado.</li>
 </ul>
 
 <h2>Contato por e-mail</h2>
-<p>Se você nos escrever, usamos seu e-mail e sua mensagem só para responder e nunca os compartilhamos.</p>
+<p>Se você nos enviar um e-mail, usaremos seu endereço e sua mensagem apenas para responder e nunca os compartilharemos.</p>
 
 <h2>Compras</h2>
 <p>As assinaturas Pro são processadas pela Apple na App Store. Não temos acesso aos seus dados de pagamento. Você pode gerenciar ou cancelar a assinatura em Ajustes › [seu nome] › Assinaturas.</p>
 
 <h2>Apagar seus dados</h2>
-<p>Apagar o app remove do dispositivo os resultados de análise, o cache, as preferências e as estatísticas. O número que registra a cota grátis usada fica nas Chaves para que reinstalar não a zere. Você pode retirar o acesso do Cullo à fototeca a qualquer momento em Ajustes › Privacidade e Segurança › Fotos.</p>
+<p>Apagar o app remove do dispositivo os resultados de varredura, o cache, as preferências, as estatísticas, o álbum oculto e as cópias dos contatos removidos. O hash do PIN e o número que registra a cota gratuita usada continuam nas Chaves. Você pode desativar o acesso do Cullo às suas fotos e contatos a qualquer momento em Ajustes › Privacidade e Segurança.</p>
 
 <h2>Crianças</h2>
-<p>O app não coleta conscientemente dados de crianças — ele não coleta dados pessoais de ninguém.</p>
+<p>O app não coleta intencionalmente dados de crianças — ele não coleta dados pessoais de ninguém.</p>
 
 <h2>Alterações</h2>
 <p>Se esta política mudar, a versão atualizada será publicada nesta página com uma nova data.</p>
