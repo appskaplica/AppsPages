@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="ko" href="../ko/privacy.html">
 <style>
   body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #1c1c1e; background: #fff; }
-  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.6em; } h3 { font-size: 1em; margin: 1.4em 0 .2em; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.6em; } h3 { font-size: 1.05em; margin: 1.8em 0 .2em; } h4 { font-size: 1em; margin: 1.2em 0 .2em; }
   nav, footer { font-size: .9em; color: #6e6e73; } nav a, footer a { margin-inline-end: .8em; white-space: nowrap; }
   footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; }
   @media (prefers-color-scheme: dark) { body { color: #f2f2f7; background: #000; } a { color: #64b5ff; } nav, footer { color: #98989d; } footer { border-color: #333; } }
@@ -27,53 +27,55 @@
 <body>
 
 <h1>Cullo Datenschutzerklärung</h1>
-<p>Zuletzt aktualisiert: 15. Dezember 2026</p>
+<p>Zuletzt aktualisiert: 20. Dezember 2026</p>
 
-<p>Cullo ist eine iOS-App, die dir hilft, Speicherplatz auf deinem iPhone freizugeben: Sie findet doppelte und ähnliche Fotos und Videos, Serienaufnahmen, Bildschirmfotos und große Videos, räumt doppelte Kontakte auf und kann private Fotos in einem versteckten Album aufbewahren. Diese Seite erklärt, welche Daten die App verwendet, wo sie gespeichert werden und wie.</p>
+<p>Cullo ist eine iOS-App, die doppelte und ähnliche Fotos, Serienaufnahmen, Bildschirmfotos, große Videos und doppelte Kontakte auf deinem iPhone findet, dir hilft, Speicherplatz freizugeben, und ein verstecktes Album enthält. Diese Seite erklärt, welche Daten die App verwendet, wo sie gespeichert werden und wie.</p>
 
 <h2>Welche Daten wir erheben</h2>
-<p>Cullo hat keine Server, keine Konten und keine Werbung, und wir tracken dich nie. Deine Fotos, Videos, Kontakte und Analyseergebnisse verlassen nie dein Gerät – wir können sie nicht sehen.</p>
-<p><strong>Anonyme Nutzungsstatistiken:</strong> Cullo kann über TelemetryDeck, einen datenschutzorientierten Analysedienst, anonyme Nutzungszahlen senden, zum Beispiel „ein Scan wurde abgeschlossen“, „die Kaufseite wurde angezeigt“ oder „ein Kauf wurde abgeschlossen“. Zahlen werden nur in groben Bereichen gesendet (etwa „1–5 GB“). Diese Signale enthalten nie Fotos, Videos, Kontakte, Dateinamen, Namen oder sonst etwas, das dich identifiziert; TelemetryDeck hasht seine zufällige App-Kennung auf dem Gerät, und die Daten werden weder mit dir verknüpft noch zum Tracking verwendet. Du kannst das jederzeit im Tab „Premium“ mit „Anonyme Nutzungsdaten teilen“ abschalten.</p>
-<p>Die einzige weitere Ausnahme ist, wenn du uns selbst eine E-Mail schreibst (siehe unten).</p>
+<p>Nur optionale, anonyme Nutzungsstatistiken, die du jederzeit ausschalten kannst (siehe unten). Cullo hat keine Konten und keine Werbung, und wir tracken dich nie. Deine Fotos, Videos, Kontakte, Dateinamen und Analyseergebnisse laden wir nie hoch und können sie nicht sehen. Wenn du uns selbst eine E-Mail schreibst, erhalten wir außerdem deine Nachricht.</p>
+
+<h2>Anonyme Nutzungsstatistiken</h2>
+<ul>
+  <li><strong>Was gesendet wird:</strong> Cullo kann Ereignisse senden, die uns helfen, die App zu verbessern: zum Beispiel, dass ein Scan oder eine Aufräumaktion beendet, der Kaufbildschirm geöffnet oder ein Kauf abgeschlossen wurde oder welche Hilfefrage gelesen wurde. Werte wie Anzahl oder Größe von Objekten werden nur als grobe Bereiche übermittelt. Dazu kommen technische Angaben: iPhone-Modell, iOS- und App-Version, Sprache, Region, Zeitzone, Bildschirm- und Bedienungshilfen-Einstellungen und wie oft die App genutzt wird. Fotos, Dateinamen, Kontakte, Namen und E-Mail-Adressen werden nie gesendet.</li>
+  <li><strong>Verarbeitung und Ausschalten:</strong> Die Statistiken werden in unserem Auftrag von <a href="https://telemetrydeck.com">TelemetryDeck</a> verarbeitet. Die verwendete zufällige Gerätekennung wird gehasht, bevor sie dein Gerät verlässt, und nicht mit dir verknüpft. Die Einstellung ist anfangs aktiviert; sobald du <em>Anonyme Nutzungsdaten teilen</em> im Tab Premium ausschaltest, werden keine Statistiken mehr gesendet.</li>
+</ul>
 
 <h2>Deine Fotomediathek</h2>
 <ul>
-  <li><strong>Analyse:</strong> Wenn du den Zugriff erlaubst, analysiert Cullo deine Fotos und Videos nur auf deinem iPhone: Exakte Duplikate findet es mit einem Datei-Hash (SHA-256), ähnliche Aufnahmen, ähnliche Videos, Schärfe, offene Augen und Gesichtsqualität mit Apples Vision-Framework. Für die Analyse werden nur Dateien gelesen, die auf dem Gerät gespeichert sind; Originale, die nur in iCloud liegen, werden dafür nicht geladen.</li>
-  <li><strong>Ansehen:</strong> Wenn du ein Foto im Vollbild öffnest oder ein Video abspielst, dessen Original nur in iCloud liegt, lädt iOS es von Apples Servern. Das übernimmt Apple, genau wie in der Fotos-App – niemals über unsere Server.</li>
-  <li><strong>Löschen:</strong> Cullo löscht nie etwas von selbst. Ausgewählte Objekte (auch Fotos, die du bei „Wischen &amp; Aufräumen“ nach links wischst) werden erst nach deiner Bestätigung und einer weiteren Nachfrage von iOS in „Zuletzt gelöscht“ verschoben und bleiben dort 30 Tage. Wenn iCloud-Fotos aktiv ist, gilt das Löschen für alle Geräte, die mit demselben Apple Account angemeldet sind.</li>
-  <li><strong>Videos verkleinern und Live Photos umwandeln:</strong> Das passiert auf deinem Gerät. Die neue Version wird zuerst als temporäre Datei vorbereitet; wenn du sie übernimmst, wird sie in deiner Mediathek gesichert und das Original in „Zuletzt gelöscht“ verschoben. Temporäre Dateien, die du nicht übernimmst, werden gelöscht.</li>
+  <li><strong>Analyse:</strong> Wenn du den Zugriff erlaubst, analysiert Cullo deine Fotos und Videos nur auf deinem iPhone: Exakte Duplikate werden per Datei-Hash (SHA-256) gefunden, ähnliche Aufnahmen, Schärfe, offene Augen und Gesichtsqualität mit Apples Vision-Framework. Für die Analyse werden nur Dateien gelesen, die auf dem Gerät liegen; Originale, die nur in iCloud sind, werden dafür nicht geladen.</li>
+  <li><strong>Ansehen:</strong> Wenn du ein Foto im Vollbild öffnest oder ein Video abspielst, dessen Original nur in iCloud liegt, lädt iOS es von Apples Servern. Das übernimmt Apple, genau wie in der Fotos-App – nie über unsere Server.</li>
+  <li><strong>Löschen:</strong> Cullo löscht nie etwas von sich aus. Ausgewählte Objekte kommen erst nach deiner Bestätigung und einer weiteren Rückfrage von iOS in „Zuletzt gelöscht“ und bleiben dort 30 Tage. Ist iCloud-Fotos aktiv, gilt das Löschen für alle Geräte mit demselben Apple Account.</li>
+  <li><strong>Videos verkleinern:</strong> Das Verkleinern geschieht auf deinem Gerät. Die neue Version wird zuerst als temporäre Datei erstellt; wenn du sie übernimmst, wird sie in deiner Mediathek gespeichert und das Original kommt in „Zuletzt gelöscht“. Nicht übernommene temporäre Dateien werden gelöscht.</li>
 </ul>
 
 <h2>Deine Kontakte</h2>
-<p>Cullo liest deine Kontakte nur, wenn du die Kontakt-Bereinigung öffnest und den Zugriff erlaubst. Es vergleicht Namen, Telefonnummern und E-Mail-Adressen auf deinem Gerät, um Duplikate und Kontakte ohne Namen oder Nummer zu finden; nichts wird hochgeladen. Kontakte werden nur nach deiner Bestätigung mit Apples Contacts-Framework zusammengeführt oder gelöscht, daher gilt die Änderung überall, wo deine Kontakte synchronisiert werden (zum Beispiel iCloud). Bevor ein Kontakt entfernt wird, bewahrt Cullo eine Kopie seiner Angaben im eigenen Speicher der App unter „Entfernt“ auf, damit du ihn wiederherstellen oder als vCard-Datei exportieren kannst. Diese Kopien kannst du jederzeit in der App löschen. Den Zugriff von Cullo kannst du unter Einstellungen › Datenschutz &amp; Sicherheit › Kontakte abschalten.</p>
-
-<h2>Verstecktes Album, PIN und Face ID</h2>
 <ul>
-  <li><strong>Versteckte Fotos:</strong> Fotos und Videos, die du ins versteckte Album verschiebst, werden in den geschützten Speicher der App auf deinem iPhone kopiert (mit Datum, Ort und Favoritenstatus) und danach, nach der Bestätigung durch iOS, aus deiner Mediathek entfernt. Sie werden nie hochgeladen. Wie andere App-Daten sind sie in deinem iPhone-Backup enthalten, wenn du iCloud-Backup nutzt oder auf einem Computer sicherst. Wenn du die App löschst, werden sie mitgelöscht – stelle sie also vorher in deiner Mediathek wieder her.</li>
-  <li><strong>PIN:</strong> Deine PIN wird nur als gesalzener Hash im Schlüsselbund deines Geräts gespeichert, nie im Klartext, und verlässt das Gerät nie.</li>
-  <li><strong>Face ID / Touch ID:</strong> Wenn du es einschaltest, prüft iOS dein Gesicht oder deinen Fingerabdruck und teilt Cullo nur mit, ob es gepasst hat. Cullo erhält oder speichert nie biometrische Daten. „PIN vergessen“ nutzt den Code deines iPhones auf dieselbe Weise.</li>
+  <li><strong>Kontakte aufräumen:</strong> Wenn du diese Funktion öffnest und den Zugriff erlaubst, liest Cullo deine Kontakte nur auf deinem iPhone, um doppelte und unvollständige zu finden; sie werden nie hochgeladen. Kontakte werden nur nach deiner Bestätigung zusammengeführt oder gelöscht. Änderungen gelten für alle Geräte, die deine Kontakte synchronisieren.</li>
+  <li><strong>Sicherung entfernter Kontakte:</strong> Name, Telefonnummern, E-Mail- und Postadressen, Links, Firma, Geburtstag und Bild jedes entfernten Kontakts bleiben im eigenen Speicher der App, damit du ihn zurückholen kannst. Diese Kopie wird gelöscht, wenn du den Kontakt wiederherstellst, ihn aus der Liste <em>Entfernt</em> nimmst oder die App löschst. Nur du kannst die Liste als Datei exportieren.</li>
 </ul>
 
 <h2>Auf deinem Gerät gespeicherte Daten</h2>
 <ul>
-  <li><strong>Scanergebnisse:</strong> Die Gruppen deines letzten Scans werden im eigenen Speicher der App nur als Foto-Kennungen (ohne Bildinhalt) gespeichert, damit die Ergebnisse ohne erneuten Scan erscheinen. Dateigrößen und Qualitätswerte werden ebenfalls zwischengespeichert, um alles zu beschleunigen.</li>
-  <li><strong>Einstellungen:</strong> Gruppen, die du mit „Nicht ähnlich“ ausblendest, dein Fortschritt bei „Wischen &amp; Aufräumen“ (Foto-Kennungen und deine Auswahl), die Liste der Videos, die nicht verkleinert werden konnten, deine Darstellungs- und Sprachwahl und ob ein Sonderangebot angezeigt wurde, werden auf deinem Gerät gespeichert.</li>
-  <li><strong>Widget und Statistiken:</strong> Eine Speicherübersicht, der Platz, den du aufräumen kannst, und deine Aufräumstatistik (Anzahl gelöschter Objekte und freigegebener Platz) liegen im gemeinsamen Container der App, damit das Widget sie anzeigen kann. Das sind nur Zahlen – keine Fotos oder Kennungen.</li>
-  <li><strong>Gratis-Kontingent:</strong> Wie viel du im kostenlosen Plan gelöscht hast (eine einzige Zahl), wird im Schlüsselbund deines Geräts gespeichert, damit eine Neuinstallation das Kontingent nicht zurücksetzt. Sie enthält keine personenbezogenen Daten und verlässt dein Gerät nie.</li>
-  <li><strong>Erinnerung:</strong> Wenn du die wöchentliche Aufräum-Erinnerung einschaltest, wird die Mitteilung lokal auf deinem Gerät geplant. Die Zahlen darin (neue Objekte und freigebbarer Platz) werden auf dem Gerät berechnet; es wird kein Push-Dienst verwendet.</li>
+  <li><strong>Scan-Ergebnisse:</strong> Die Gruppen deines letzten Scans werden nur als Foto-Kennungen (ohne Bildinhalt) im eigenen Speicher der App abgelegt, damit die Ergebnisse ohne neuen Scan erscheinen. Dateigrößen und Qualitätswerte werden zur Beschleunigung zwischengespeichert.</li>
+  <li><strong>Verstecktes Album:</strong> Fotos und Videos, die du ins versteckte Album verschiebst, liegen mit Datum und Ort im eigenen Speicher der App und sind durch den iOS-Dateischutz gesichert. Ist ein Original nur in iCloud, lädt iOS es zuerst von Apple. Deine PIN selbst wird nicht gespeichert, nur ihr Hash im Schlüsselbund. Die Prüfung per Face ID oder Touch ID übernimmt iOS; wir haben keinen Zugriff auf deine biometrischen Daten.</li>
+  <li><strong>Einstellungen:</strong> Gruppen, die du mit „Nicht ähnlich“ ausblendest, die Liste der Videos, die sich nicht verkleinern ließen, deine Auswahl beim Wisch-Aufräumen und Einstellungen wie Sprache und Darstellung werden auf deinem Gerät gespeichert.</li>
+  <li><strong>Widget und Statistik:</strong> Eine Speicherübersicht, der aufräumbare Platz und deine Aufräum-Statistik (Anzahl gelöschter Objekte und gewonnener Platz) liegen im gemeinsamen Container der App, damit das Widget sie anzeigen kann. Das sind nur Zahlen – keine Fotos oder Kennungen.</li>
+  <li><strong>Gratis-Kontingent:</strong> Wie viel du im kostenlosen Plan gelöscht hast (eine einzelne Zahl), wird im Schlüsselbund deines Geräts gespeichert, damit eine Neuinstallation das Kontingent nicht zurücksetzt. Sie enthält keine personenbezogenen Daten und verlässt dein Gerät nie.</li>
+  <li><strong>Erinnerung:</strong> Wenn du die wöchentliche Aufräum-Erinnerung aktivierst, wird die Mitteilung lokal auf deinem Gerät geplant. Die Zahlen darin (neue Objekte und freigebbarer Platz) werden auf dem Gerät berechnet; es wird kein Push-Dienst genutzt. Wenn du Mitteilungen erlaubt hast, kann dich eine lokale Mitteilung auch daran erinnern, dass ein dir angebotener Sonderpreis oder dein Pro-Abo bald endet.</li>
+  <li><strong>Backups:</strong> Wenn du dein iPhone in iCloud oder auf einem Computer sicherst, können die Daten der App, auch das versteckte Album und entfernte Kontakte, Teil dieses Backups sein. Diese Backups verwalten Apple und du; wir haben keinen Zugriff darauf.</li>
 </ul>
 
 <h2>Kontakt per E-Mail</h2>
-<p>Wenn du uns eine E-Mail schreibst, verwenden wir deine E-Mail-Adresse und Nachricht nur, um zu antworten, und geben sie nie weiter.</p>
+<p>Wenn du uns eine E-Mail schreibst, verwenden wir deine E-Mail-Adresse und Nachricht nur zum Antworten und geben sie nie weiter.</p>
 
 <h2>Käufe</h2>
 <p>Pro-Abos werden von Apple über den App Store abgewickelt. Wir haben keinen Zugriff auf deine Zahlungsdaten. Du kannst dein Abo unter Einstellungen › [dein Name] › Abonnements verwalten oder kündigen.</p>
 
 <h2>Daten löschen</h2>
-<p>Wenn du die App löschst, werden Scanergebnisse, Cache, Einstellungen, Statistiken, das versteckte Album und die Kopien entfernter Kontakte von deinem Gerät entfernt. Der PIN-Hash und die Zahl deines genutzten Gratis-Kontingents bleiben im Schlüsselbund. Den Zugriff von Cullo auf deine Fotos und Kontakte kannst du jederzeit unter Einstellungen › Datenschutz &amp; Sicherheit abschalten.</p>
+<p>Beim Löschen der App werden Scan-Ergebnisse, Zwischenspeicher, Einstellungen, Statistik, die Sicherung entfernter Kontakte und <strong>alle Fotos und Videos im versteckten Album</strong> von deinem Gerät entfernt. Stelle also vorher in deiner Mediathek wieder her, was du behalten möchtest. Im Schlüsselbund bleiben nur dein genutztes Gratis-Kontingent (damit eine Neuinstallation es nicht zurücksetzt) und, falls du eine PIN festgelegt hast, deren Hash. Den Zugriff von Cullo auf deine Fotomediathek kannst du jederzeit unter Einstellungen › Datenschutz & Sicherheit › Fotos entziehen; den Zugriff auf Kontakte findest du dort unter „Kontakte“.</p>
 
 <h2>Kinder</h2>
-<p>Die App erhebt wissentlich keine Daten von Kindern – sie erhebt von niemandem personenbezogene Daten.</p>
+<p>Die App erhebt wissentlich keine personenbezogenen Daten von Kindern. Die anonymen Statistiken enthalten nichts, was jemanden identifiziert.</p>
 
 <h2>Änderungen</h2>
 <p>Wenn sich diese Erklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht.</p>
